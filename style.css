@@ -1,0 +1,212 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.logo-container{
+   
+    display: none;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+.logo a{
+    display: block;
+}
+.logo a img{
+    height: 80px;
+}
+.logo .search-box{
+    width: 90%;
+    background-color: #eee;
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 1px 1px 8px #888;
+    
+}
+.logo .search-box input{
+    width: 90%;
+    height: 100%;
+    outline: none;
+    border: none;
+    padding: 10px;
+}
+.logo .search-box .btn-search{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.logo .search-box .btn-search:hover{
+    background-color: aqua;
+}
+.menu-bar{
+    background-color: rgb(175, 168, 223);
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5px;
+}
+.menu ul{
+    list-style-type: none;
+   
+    padding: 8px;
+    display: flex;
+   
+}
+.menu ul li a{
+    display: flex;
+    padding: 12px;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+}
+.menu ul li a span{
+    font-size: 15px;
+}
+.menu ul li a:hover{
+    background-color: #888;
+    border-radius: 9px;
+}
+.menu ul:nth-child(1) li .btn-menu {
+ display: block;
+}
+.menu ul:nth-child(1) li:not(.btn-menu){
+    display: none;
+}
+.item-container{
+    margin-top:  8px;
+}
+.title-box{
+    padding: 0;
+}
+.title-box h1{
+    font-size: 20px;
+    background-color: #f2eeee;
+    padding: 12px;
+}
+.item-box{
+    height: 350px;
+    padding: 0 5px;
+
+}
+.item-box .box{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    position: relative;
+}
+.item-box .box .img-box{
+    width: 100%;
+    height: 60%;
+    background-color: red;
+}
+.item-box .box .img-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.item-box .box .txt-box{
+     width: 100%;
+    height: 40%;
+    background-color: rgb(172, 154, 154);
+    position: relative;
+}
+.item-box .box .txt-box h1{
+    font-size: 30px;
+    margin: 0;
+}
+.item-box .box .txt-box p{
+    font-size: 25px;
+    margin: 0;
+}
+.item-box .box .btn-action{
+    width: 100%;
+    height: 30px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: flex;
+}
+.item-box .box .btn-action .btn1{
+    width: 34%;
+    height: 100%;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: beige;
+}
+.item-box .box .btn-action .btn-1{
+ background-color: orange;
+}
+.item-box .box .btn-action .btn-2{
+ background-color: rgb(90, 180, 90);
+}
+.item-box .box .btn-action .btn-3{
+ background-color: rgb(103, 113, 214);
+}
+.item-box{
+    height: 380px;
+    margin-bottom: 10px;
+}
+.item-box .box .img-box{
+    height: 55%;
+}
+.item-box .box .txt-box{
+    height: 45%;
+}
+.item-box .box .txt-box h1{
+    font-size: 17px;
+    padding: 6px 8px 0;
+}
+.item-box .box .txt-box p{
+    font-size: 14px;
+    padding: 4px 8px;
+}
+.item-box .box .txt-box .price{
+    position: absolute;
+    right: 8px;
+    bottom: 38px;
+    color: red;
+    font-weight: bold;
+}
+@media (min-width: 576px){
+    .title-box{
+        padding: 0 5px;
+    }
+}
+@media (min-width: 768px){
+    
+}
+@media (min-width: 992px){
+    .logo-container{
+  
+    display: block;
+}
+.menu ul:nth-child(1) li.btn-menu {
+    display: none;
+}
+.menu ul:nth-child(1) li:not(.btn-menu){
+    display: block;
+}
+.menu ul:nth-child(2) li.btn-seatch-1{
+    display: none;
+}
+}
+@media (min-width:1200px){
+
+}
+@media (min-width: 1400px){
+
+}
